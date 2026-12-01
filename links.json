@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T02:25:27.586Z",
-  "count": 39476,
+  "generatedAt": "2026-12-01T09:43:59.291Z",
+  "count": 39478,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -139065,6 +139065,13 @@
       ]
     },
     {
+      "domain": "lat.pe",
+      "retrievedAt": "2026-12-01T09:43:38.540Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "latabernadelmartillo.com",
       "retrievedAt": "2024-02-18T18:05:23.037Z",
       "providers": [
@@ -180325,6 +180332,13 @@
     {
       "domain": "osastrologos.com.br",
       "retrievedAt": "2024-02-18T18:00:49.899Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "oscam.ml",
+      "retrievedAt": "2026-12-01T09:43:55.552Z",
       "providers": [
         "afraid.org"
       ]
