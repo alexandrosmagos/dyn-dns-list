@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T09:43:59.291Z",
-  "count": 39478,
+  "generatedAt": "2026-12-02T16:35:32.735Z",
+  "count": 39487,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -61694,6 +61694,13 @@
       ]
     },
     {
+      "domain": "decennia.hk",
+      "retrievedAt": "2026-12-02T16:35:18.345Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "deceptalyze.com",
       "retrievedAt": "2024-02-18T18:05:27.111Z",
       "providers": [
@@ -68507,6 +68514,13 @@
     {
       "domain": "don.to",
       "retrievedAt": "2024-02-18T18:00:50.910Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "donadescuentos.cl",
+      "retrievedAt": "2026-12-02T16:35:22.350Z",
       "providers": [
         "afraid.org"
       ]
@@ -99830,6 +99844,13 @@
       ]
     },
     {
+      "domain": "gre-jellyfin.com",
+      "retrievedAt": "2026-12-02T16:35:25.347Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "greaternepal.org.np",
       "retrievedAt": "2024-02-18T18:01:08.022Z",
       "providers": [
@@ -113692,6 +113713,13 @@
     {
       "domain": "ilibili.net",
       "retrievedAt": "2026-01-13T21:19:38.521Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "ilievnet.com",
+      "retrievedAt": "2026-12-02T16:33:29.293Z",
       "providers": [
         "afraid.org"
       ]
@@ -161411,6 +161439,13 @@
     {
       "domain": "montanaelkantler.com",
       "retrievedAt": "2024-02-18T18:04:52.884Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "montanalibre.cl",
+      "retrievedAt": "2026-12-02T16:35:23.346Z",
       "providers": [
         "afraid.org"
       ]
@@ -221014,6 +221049,13 @@
       ]
     },
     {
+      "domain": "silentsalvo.com",
+      "retrievedAt": "2026-12-02T16:35:28.347Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "silexcorp.com.ar",
       "retrievedAt": "2024-02-18T18:00:33.793Z",
       "providers": [
@@ -237891,6 +237933,13 @@
       ]
     },
     {
+      "domain": "tars-ai.space",
+      "retrievedAt": "2026-12-02T16:35:09.343Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "tartsandcrafts.ca",
       "retrievedAt": "2024-02-18T18:00:49.902Z",
       "providers": [
@@ -242177,6 +242226,13 @@
     {
       "domain": "theblakescape.com.au",
       "retrievedAt": "2024-02-18T18:02:18.726Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "theblostvps.xyz",
+      "retrievedAt": "2026-12-02T16:35:23.347Z",
       "providers": [
         "afraid.org"
       ]
@@ -266474,6 +266530,13 @@
     {
       "domain": "wincommander.co.uk",
       "retrievedAt": "2024-02-18T18:04:37.286Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "windctrl.md",
+      "retrievedAt": "2026-12-02T16:35:28.347Z",
       "providers": [
         "afraid.org"
       ]
