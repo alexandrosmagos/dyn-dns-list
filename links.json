@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T16:35:32.735Z",
-  "count": 39487,
+  "generatedAt": "2026-12-03T20:52:30.966Z",
+  "count": 39488,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -231257,6 +231257,13 @@
     {
       "domain": "stm.ar",
       "retrievedAt": "2024-12-17T21:15:25.859Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "stmcorreo.com.ve",
+      "retrievedAt": "2026-12-03T20:52:21.714Z",
       "providers": [
         "afraid.org"
       ]
