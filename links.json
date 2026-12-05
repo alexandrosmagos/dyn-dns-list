@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T10:33:18.247Z",
-  "count": 39488,
+  "generatedAt": "2026-12-05T02:47:41.916Z",
+  "count": 39490,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -194059,6 +194059,20 @@
     {
       "domain": "project-mind.info",
       "retrievedAt": "2024-02-18T18:03:11.499Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "project25.space",
+      "retrievedAt": "2026-12-05T02:47:37.758Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "project25.xyz",
+      "retrievedAt": "2026-12-05T02:47:37.758Z",
       "providers": [
         "afraid.org"
       ]
