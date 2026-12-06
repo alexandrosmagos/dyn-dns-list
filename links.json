@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T02:47:41.916Z",
-  "count": 39490,
+  "generatedAt": "2026-12-06T02:03:22.700Z",
+  "count": 39491,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -137289,6 +137289,13 @@
     {
       "domain": "labulesca.it",
       "retrievedAt": "2024-02-18T18:04:10.712Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "laburi.es",
+      "retrievedAt": "2026-12-06T02:03:08.644Z",
       "providers": [
         "afraid.org"
       ]
