@@ -54,6 +54,7 @@ $TTL 60
 1-cl.com. CNAME .
 100-p.ru. CNAME .
 100003.xyz. CNAME .
+100040.xyz. CNAME .
 1000doors.com. CNAME .
 1000pizzas.com. CNAME .
 1000views.com. CNAME .
@@ -482,6 +483,7 @@ $TTL 60
 713333.com.ar. CNAME .
 719.ch. CNAME .
 72724243473.de. CNAME .
+72745.com. CNAME .
 72899.com. CNAME .
 73140.net. CNAME .
 735happ.com. CNAME .
@@ -15022,6 +15024,7 @@ hceplan.co.za. CNAME .
 hceu.com.ar. CNAME .
 hcf.org.za. CNAME .
 hcfb.cl. CNAME .
+hciledcloud.com. CNAME .
 hcileds.com. CNAME .
 hclub.ar. CNAME .
 hcnworld.com. CNAME .
@@ -16358,6 +16361,7 @@ imolesworth.info. CNAME .
 imoveispinho.com.br. CNAME .
 impactbs.my. CNAME .
 impactephemere.com. CNAME .
+impactfagaras.ro. CNAME .
 impactgaming.com. CNAME .
 impactizer.com. CNAME .
 impala-indonesia.com. CNAME .
@@ -17127,6 +17131,7 @@ ishopinafrica.com. CNAME .
 ishuhozyaina.com. CNAME .
 ishwor-shrestha.com.np. CNAME .
 isid.hk. CNAME .
+isidis.ru. CNAME .
 isigonis.gr. CNAME .
 isiklik.net. CNAME .
 isitdownforyou.com. CNAME .

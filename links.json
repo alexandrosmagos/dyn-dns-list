@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T02:15:16.725Z",
-  "count": 39491,
+  "generatedAt": "2026-12-08T07:01:01.964Z",
+  "count": 39496,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -369,6 +369,13 @@
     {
       "domain": "100003.xyz",
       "retrievedAt": "2024-02-18T18:02:52.081Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "100040.xyz",
+      "retrievedAt": "2026-12-08T07:00:49.695Z",
       "providers": [
         "afraid.org"
       ]
@@ -3365,6 +3372,13 @@
     {
       "domain": "72724243473.de",
       "retrievedAt": "2024-02-18T18:04:26.836Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "72745.com",
+      "retrievedAt": "2026-12-08T07:00:47.695Z",
       "providers": [
         "afraid.org"
       ]
@@ -105150,6 +105164,13 @@
       ]
     },
     {
+      "domain": "hciledcloud.com",
+      "retrievedAt": "2026-12-08T06:59:26.645Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "hcileds.com",
       "retrievedAt": "2025-08-25T21:17:34.338Z",
       "providers": [
@@ -114502,6 +114523,13 @@
       ]
     },
     {
+      "domain": "impactfagaras.ro",
+      "retrievedAt": "2026-12-08T07:00:56.699Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "impactgaming.com",
       "retrievedAt": "2024-02-18T18:05:14.846Z",
       "providers": [
@@ -119880,6 +119908,13 @@
     {
       "domain": "isid.hk",
       "retrievedAt": "2024-02-18T18:00:55.946Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "isidis.ru",
+      "retrievedAt": "2026-12-08T06:58:47.623Z",
       "providers": [
         "afraid.org"
       ]
