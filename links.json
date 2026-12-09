@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T07:01:01.964Z",
-  "count": 39496,
+  "generatedAt": "2026-12-09T05:18:42.684Z",
+  "count": 39499,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -69058,6 +69058,13 @@
       ]
     },
     {
+      "domain": "dotapp.gr",
+      "retrievedAt": "2026-12-09T05:18:32.657Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "dotatdot.net",
       "retrievedAt": "2024-02-18T18:01:44.288Z",
       "providers": [
@@ -112402,6 +112409,13 @@
       ]
     },
     {
+      "domain": "icecube.cl",
+      "retrievedAt": "2026-12-09T05:18:32.658Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "icedaq.ch",
       "retrievedAt": "2024-02-18T18:04:41.629Z",
       "providers": [
@@ -120307,6 +120321,13 @@
     {
       "domain": "isukato.de",
       "retrievedAt": "2026-01-13T21:18:51.505Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "isunas.de",
+      "retrievedAt": "2026-12-09T05:18:11.643Z",
       "providers": [
         "afraid.org"
       ]
