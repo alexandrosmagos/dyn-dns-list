@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T05:18:42.684Z",
-  "count": 39499,
+  "generatedAt": "2026-12-10T09:12:11.787Z",
+  "count": 39506,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -62093,6 +62093,13 @@
       ]
     },
     {
+      "domain": "defnecoskun.com",
+      "retrievedAt": "2026-12-10T09:12:06.901Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "defnull.tk",
       "retrievedAt": "2024-02-18T18:04:29.211Z",
       "providers": [
@@ -112570,6 +112577,13 @@
       ]
     },
     {
+      "domain": "icontractor.ru",
+      "retrievedAt": "2026-12-10T09:12:05.899Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "icore.ro",
       "retrievedAt": "2024-02-18T18:01:35.158Z",
       "providers": [
@@ -161248,6 +161262,13 @@
       ]
     },
     {
+      "domain": "monitorit.us",
+      "retrievedAt": "2026-12-10T09:12:00.898Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "monitorme.co.uk",
       "retrievedAt": "2024-02-18T18:01:42.272Z",
       "providers": [
@@ -193947,6 +193968,13 @@
     {
       "domain": "profilog.hr",
       "retrievedAt": "2024-02-18T18:05:24.070Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "profit24.space",
+      "retrievedAt": "2026-12-10T09:12:05.900Z",
       "providers": [
         "afraid.org"
       ]
@@ -248727,6 +248755,13 @@
       ]
     },
     {
+      "domain": "totoneto.space",
+      "retrievedAt": "2026-12-10T09:12:05.900Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "totorabu.com",
       "retrievedAt": "2024-02-18T18:04:55.891Z",
       "providers": [
@@ -251242,6 +251277,13 @@
     {
       "domain": "ttechr.com",
       "retrievedAt": "2024-02-18T18:00:51.914Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "tterp.space",
+      "retrievedAt": "2026-12-10T09:12:05.900Z",
       "providers": [
         "afraid.org"
       ]
@@ -275112,6 +275154,13 @@
     {
       "domain": "zhelondz.de",
       "retrievedAt": "2024-02-18T18:02:51.092Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "zhguti.ru",
+      "retrievedAt": "2026-12-10T09:12:05.901Z",
       "providers": [
         "afraid.org"
       ]
