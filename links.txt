@@ -1930,6 +1930,7 @@ americasarmy.ro
 americati.cl
 amestris.cl
 amfid.ch
+amgcobranza.com.mx
 amhitech.my
 amiausa.com
 amibirla.com
@@ -12815,6 +12816,7 @@ freeddns.org
 freeddns.tokyo
 freeddns.uk
 freeddns.us
+freedns.bearstool.com
 freedns.chromebook.digital
 freedns.net.br
 freedns.rocks
@@ -24091,6 +24093,7 @@ navstar.ir
 navtek.ro
 navyk.web.id
 nawiscool.com
+nax.cl
 nayama.com.np
 nazari.org
 nazario.com.mx
@@ -31462,6 +31465,7 @@ shrinkinminkin.com
 shrishliquor.com.np
 shristykiran.com.np
 shrpnt.com
+shtorny.com
 shuangqitours.com.np
 shubhamgiri.com.np
 shubhammedia.com.np

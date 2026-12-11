@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:12:11.787Z",
-  "count": 39506,
+  "generatedAt": "2026-12-11T10:48:33.445Z",
+  "count": 39510,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -13522,6 +13522,13 @@
     {
       "domain": "amfid.ch",
       "retrievedAt": "2024-02-18T18:01:36.228Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "amgcobranza.com.mx",
+      "retrievedAt": "2026-12-11T10:48:20.981Z",
       "providers": [
         "afraid.org"
       ]
@@ -89719,6 +89726,13 @@
       "retrievedAt": "2024-02-18T17:56:25.910Z",
       "providers": [
         "now-dns.com"
+      ]
+    },
+    {
+      "domain": "freedns.bearstool.com",
+      "retrievedAt": "2026-12-11T10:48:25.983Z",
+      "providers": [
+        "afraid.org"
       ]
     },
     {
@@ -168654,6 +168668,13 @@
       ]
     },
     {
+      "domain": "nax.cl",
+      "retrievedAt": "2026-12-11T10:48:28.994Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "nayama.com.np",
       "retrievedAt": "2024-02-18T18:03:47.139Z",
       "providers": [
@@ -220246,6 +220267,13 @@
     {
       "domain": "shrpnt.com",
       "retrievedAt": "2024-02-18T18:03:49.177Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "shtorny.com",
+      "retrievedAt": "2026-12-11T10:48:24.983Z",
       "providers": [
         "afraid.org"
       ]
