@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T10:48:33.445Z",
-  "count": 39510,
+  "generatedAt": "2026-12-12T10:55:10.585Z",
+  "count": 39511,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -154635,6 +154635,13 @@
     {
       "domain": "mediaplan.md",
       "retrievedAt": "2024-02-18T18:01:00.962Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "mediaprospect.md",
+      "retrievedAt": "2026-12-12T10:55:06.790Z",
       "providers": [
         "afraid.org"
       ]
