@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T10:55:10.585Z",
-  "count": 39511,
+  "generatedAt": "2026-12-13T09:01:14.402Z",
+  "count": 39514,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -82,6 +82,13 @@
     {
       "domain": "01010101.xyz",
       "retrievedAt": "2024-02-18T18:03:38.769Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "01012028.xyz",
+      "retrievedAt": "2026-12-13T09:01:09.228Z",
       "providers": [
         "afraid.org"
       ]
@@ -79117,6 +79124,13 @@
       ]
     },
     {
+      "domain": "eromaxe.com",
+      "retrievedAt": "2026-12-13T09:01:09.228Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "erotikload.at",
       "retrievedAt": "2024-02-18T18:00:37.792Z",
       "providers": [
@@ -84439,6 +84453,13 @@
     {
       "domain": "fcoromo.xyz",
       "retrievedAt": "2024-02-18T18:03:00.404Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "fcr.sk",
+      "retrievedAt": "2026-12-13T09:00:49.215Z",
       "providers": [
         "afraid.org"
       ]
