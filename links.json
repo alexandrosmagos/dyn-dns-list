@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T15:15:32.938Z",
-  "count": 39516,
+  "generatedAt": "2026-12-16T09:27:09.629Z",
+  "count": 39518,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -156292,6 +156292,13 @@
       ]
     },
     {
+      "domain": "metallicstream.org",
+      "retrievedAt": "2026-12-16T09:27:03.972Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "metallicstream.pro",
       "retrievedAt": "2026-04-24T21:45:23.169Z",
       "providers": [
@@ -234960,6 +234967,13 @@
     {
       "domain": "svennis.ro",
       "retrievedAt": "2024-02-18T18:01:25.108Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "svenseebeck.de",
+      "retrievedAt": "2026-12-16T09:26:57.969Z",
       "providers": [
         "afraid.org"
       ]
