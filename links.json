@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T01:44:02.654Z",
-  "count": 39520,
+  "generatedAt": "2026-12-18T00:08:50.623Z",
+  "count": 39521,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -239699,6 +239699,13 @@
     {
       "domain": "technopagans.com",
       "retrievedAt": "2024-02-18T18:00:24.421Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "technopagans.eu",
+      "retrievedAt": "2026-12-18T00:08:47.267Z",
       "providers": [
         "afraid.org"
       ]
