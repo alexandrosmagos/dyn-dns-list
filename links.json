@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T00:04:51.426Z",
-  "count": 39526,
+  "generatedAt": "2026-12-19T23:44:17.188Z",
+  "count": 39528,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -39058,6 +39058,13 @@
     {
       "domain": "cactuschill.net",
       "retrievedAt": "2026-12-17T01:43:55.874Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "cactuschill.org",
+      "retrievedAt": "2026-12-19T23:44:10.914Z",
       "providers": [
         "afraid.org"
       ]
@@ -83515,6 +83522,13 @@
     {
       "domain": "family-lo.com",
       "retrievedAt": "2024-02-18T18:04:50.872Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "family-xyz.com",
+      "retrievedAt": "2026-12-19T23:43:34.891Z",
       "providers": [
         "afraid.org"
       ]
