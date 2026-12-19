@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:08:50.623Z",
-  "count": 39521,
+  "generatedAt": "2026-12-19T00:04:51.426Z",
+  "count": 39526,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -1979,6 +1979,13 @@
     {
       "domain": "321.com.ar",
       "retrievedAt": "2024-02-18T18:04:16.787Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "323264.xyz",
+      "retrievedAt": "2026-12-19T00:04:47.302Z",
       "providers": [
         "afraid.org"
       ]
@@ -20331,6 +20338,13 @@
       ]
     },
     {
+      "domain": "assistenciapc.com",
+      "retrievedAt": "2026-12-19T00:04:47.302Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "association-solefe.fr",
       "retrievedAt": "2024-03-31T21:13:39.733Z",
       "providers": [
@@ -30462,6 +30476,13 @@
     {
       "domain": "bin.com.np",
       "retrievedAt": "2024-02-18T18:01:05.003Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "binaemas.my",
+      "retrievedAt": "2026-12-19T00:04:42.300Z",
       "providers": [
         "afraid.org"
       ]
@@ -81653,6 +81674,13 @@
     {
       "domain": "example.org.il",
       "retrievedAt": "2024-02-18T18:04:50.871Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "examwings.eu",
+      "retrievedAt": "2026-12-19T00:04:44.303Z",
       "providers": [
         "afraid.org"
       ]
@@ -219280,6 +219308,13 @@
     {
       "domain": "shayu-family.net",
       "retrievedAt": "2026-02-16T21:26:54.602Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "shchip.ru",
+      "retrievedAt": "2026-12-19T00:04:47.301Z",
       "providers": [
         "afraid.org"
       ]
