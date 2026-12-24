@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T01:00:21.181Z",
-  "count": 39533,
+  "generatedAt": "2026-12-24T01:06:52.054Z",
+  "count": 39536,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -7026,6 +7026,13 @@
     {
       "domain": "adipur.com",
       "retrievedAt": "2024-02-18T18:00:49.900Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "adirondack-camp.com",
+      "retrievedAt": "2026-12-24T01:06:36.432Z",
       "providers": [
         "afraid.org"
       ]
@@ -20991,6 +20998,13 @@
     {
       "domain": "atemycookie.com",
       "retrievedAt": "2024-02-18T18:03:39.774Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "atendo.ar",
+      "retrievedAt": "2026-12-24T01:06:48.444Z",
       "providers": [
         "afraid.org"
       ]
@@ -97515,6 +97529,13 @@
     {
       "domain": "gls-drone-pilot.com",
       "retrievedAt": "2024-02-18T18:01:15.071Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "glsys.ca",
+      "retrievedAt": "2026-12-24T01:06:48.449Z",
       "providers": [
         "afraid.org"
       ]
