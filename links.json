@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T01:03:52.069Z",
-  "count": 39537,
+  "generatedAt": "2026-12-26T00:51:55.953Z",
+  "count": 39538,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -179107,6 +179107,13 @@
     {
       "domain": "openchain.pt",
       "retrievedAt": "2024-02-18T18:00:48.888Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "openchoice.cl",
+      "retrievedAt": "2026-12-26T00:51:43.602Z",
       "providers": [
         "afraid.org"
       ]
