@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T00:20:34.402Z",
-  "count": 39538,
+  "generatedAt": "2026-12-28T00:32:05.561Z",
+  "count": 39541,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -186329,6 +186329,13 @@
       ]
     },
     {
+      "domain": "perceptionnext.xyz",
+      "retrievedAt": "2026-12-28T00:31:59.455Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "perciun.md",
       "retrievedAt": "2024-02-18T18:00:42.839Z",
       "providers": [
@@ -205635,6 +205642,13 @@
       ]
     },
     {
+      "domain": "ritax.space",
+      "retrievedAt": "2026-12-28T00:31:50.443Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "ritebooks.com",
       "retrievedAt": "2025-10-15T21:18:12.578Z",
       "providers": [
@@ -209508,6 +209522,13 @@
     {
       "domain": "runbsd.io",
       "retrievedAt": "2024-02-18T18:00:46.867Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "runchallenge.co.za",
+      "retrievedAt": "2026-12-28T00:32:00.454Z",
       "providers": [
         "afraid.org"
       ]
