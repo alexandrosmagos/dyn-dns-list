@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T00:32:05.561Z",
-  "count": 39541,
+  "generatedAt": "2026-12-29T03:27:50.097Z",
+  "count": 39546,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -79614,6 +79614,13 @@
       ]
     },
     {
+      "domain": "esgo.tw",
+      "retrievedAt": "2026-12-29T03:27:47.104Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "eshep.net",
       "retrievedAt": "2025-05-21T21:08:13.328Z",
       "providers": [
@@ -144742,6 +144749,13 @@
       ]
     },
     {
+      "domain": "lomasalto.com",
+      "retrievedAt": "2026-12-29T03:27:34.931Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "lomasturismo.tur.ar",
       "retrievedAt": "2024-02-18T18:03:06.462Z",
       "providers": [
@@ -192545,6 +192559,13 @@
       ]
     },
     {
+      "domain": "praktix.space",
+      "retrievedAt": "2026-12-29T03:27:26.931Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "pralad.com.np",
       "retrievedAt": "2024-02-18T18:01:25.107Z",
       "providers": [
@@ -230058,6 +230079,13 @@
       ]
     },
     {
+      "domain": "stall1.nu",
+      "retrievedAt": "2026-12-29T03:26:58.749Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
       "domain": "stalouis.com",
       "retrievedAt": "2026-02-03T21:32:56.401Z",
       "providers": [
@@ -244340,6 +244368,13 @@
     {
       "domain": "therightcliq.com",
       "retrievedAt": "2024-02-18T18:04:01.549Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "thermalpredator.com",
+      "retrievedAt": "2026-12-29T03:27:26.934Z",
       "providers": [
         "afraid.org"
       ]
