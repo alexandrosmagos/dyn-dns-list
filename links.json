@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T01:48:39.852Z",
-  "count": 39547,
+  "generatedAt": "2026-12-31T01:32:17.939Z",
+  "count": 39548,
   "domains": [
     {
       "domain": "0000000000000000000000.com",
@@ -32408,6 +32408,13 @@
     {
       "domain": "blinuxshell.ir",
       "retrievedAt": "2024-02-18T18:04:27.831Z",
+      "providers": [
+        "afraid.org"
+      ]
+    },
+    {
+      "domain": "bliq.cc",
+      "retrievedAt": "2026-12-31T01:32:06.181Z",
       "providers": [
         "afraid.org"
       ]
